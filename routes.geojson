@@ -1,0 +1,877 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z16",
+    "tier": "critical",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2516135,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z16",
+    "tier": "critical",
+    "leg": "water",
+    "mode": "boat",
+    "to": null,
+    "length_m": 74
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z16",
+    "tier": "critical",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 2",
+    "length_m": 320
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z16",
+    "tier": "critical",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital B",
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z17",
+    "tier": "critical",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 180
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.2520744,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z17",
+    "tier": "critical",
+    "leg": "water",
+    "mode": "boat",
+    "to": null,
+    "length_m": 72
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.2522127,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z17",
+    "tier": "critical",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 3",
+    "length_m": 500
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z17",
+    "tier": "critical",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital B",
+    "length_m": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z09",
+    "tier": "high",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z09",
+    "tier": "high",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 1",
+    "length_m": 160
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z09",
+    "tier": "high",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital B",
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z15",
+    "tier": "high",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2511525,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z15",
+    "tier": "high",
+    "leg": "water",
+    "mode": "boat",
+    "to": null,
+    "length_m": 65
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z15",
+    "tier": "high",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 1",
+    "length_m": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z15",
+    "tier": "high",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital A",
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z10",
+    "tier": "high",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z10",
+    "tier": "high",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 2",
+    "length_m": 320
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z10",
+    "tier": "high",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital B",
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z11",
+    "tier": "medium",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 180
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.2522127,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z11",
+    "tier": "medium",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 3",
+    "length_m": 500
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z11",
+    "tier": "medium",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital B",
+    "length_m": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.2527659,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z18",
+    "tier": "medium",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 240
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2527659,
+      13.0504971
+     ],
+     [
+      80.2525354,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z18",
+    "tier": "medium",
+    "leg": "water",
+    "mode": "boat",
+    "to": null,
+    "length_m": 74
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2527659,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.2522127,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z18",
+    "tier": "medium",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 3",
+    "length_m": 560
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2527659,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z18",
+    "tier": "medium",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital B",
+    "length_m": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z22",
+    "tier": "medium",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 230
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z22",
+    "tier": "medium",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 2",
+    "length_m": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z22",
+    "tier": "medium",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital A",
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.2522127,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z23",
+    "tier": "medium",
+    "leg": "response",
+    "mode": "road",
+    "to": null,
+    "length_m": 320
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z23",
+    "tier": "medium",
+    "leg": "evacuation",
+    "mode": "road",
+    "to": "Shelter 3",
+    "length_m": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "zone": "Z23",
+    "tier": "medium",
+    "leg": "casualty",
+    "mode": "road",
+    "to": "Hospital B",
+    "length_m": 500
+   }
+  }
+ ]
+}

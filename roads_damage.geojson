@@ -1,0 +1,509 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.25,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.05
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 55
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0504971
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.05
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 55
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0504971
+     ],
+     [
+      80.251383,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "status": "blocked",
+    "flooded_frac": 0.87,
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.2527659,
+      13.0504971
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.05
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 55
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0504971
+     ],
+     [
+      80.2522127,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "status": "blocked",
+    "flooded_frac": 0.65,
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.25,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.251383,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "status": "blocked",
+    "flooded_frac": 0.7,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0511299
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0511299
+     ],
+     [
+      80.2522127,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "status": "blocked",
+    "flooded_frac": 1.0,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0511299
+     ],
+     [
+      80.251383,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "status": "blocked",
+    "flooded_frac": 0.57,
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0511299
+     ],
+     [
+      80.2527659,
+      13.0511299
+     ]
+    ]
+   },
+   "properties": {
+    "status": "blocked",
+    "flooded_frac": 0.45,
+    "length_m": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0511299
+     ],
+     [
+      80.2522127,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "status": "blocked",
+    "flooded_frac": 0.43,
+    "length_m": 70
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.25,
+      13.0517626
+     ],
+     [
+      80.2505532,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2505532,
+      13.0517626
+     ],
+     [
+      80.2505532,
+      13.0522598
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 55
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.2522127,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 90
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.251383,
+      13.0517626
+     ],
+     [
+      80.251383,
+      13.0522598
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 55
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0517626
+     ],
+     [
+      80.2527659,
+      13.0517626
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2522127,
+      13.0517626
+     ],
+     [
+      80.2522127,
+      13.0522598
+     ]
+    ]
+   },
+   "properties": {
+    "status": "passable",
+    "flooded_frac": 0.0,
+    "length_m": 55
+   }
+  }
+ ]
+}

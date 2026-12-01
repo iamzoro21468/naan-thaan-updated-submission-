@@ -1,0 +1,1916 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2522964,
+     13.0501091
+    ]
+   },
+   "properties": {
+    "object_id": 97,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 23,
+    "conf": 0.777,
+    "first_seen": "2026-12-01T06:32:33.600Z",
+    "best_frame": 279,
+    "best_bbox": "117 153 126 162",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.251707,
+     13.0511247
+    ]
+   },
+   "properties": {
+    "object_id": 52,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 26,
+    "conf": 0.768,
+    "first_seen": "2026-12-01T06:31:37.400Z",
+    "best_frame": 176,
+    "best_bbox": "756 453 765 462",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2519151,
+     13.0517891
+    ]
+   },
+   "properties": {
+    "object_id": 68,
+    "cls": "vehicle",
+    "uncertainty_m": 3.1,
+    "n_obs": 13,
+    "conf": 0.863,
+    "first_seen": "2026-12-01T06:32:10.100Z",
+    "best_frame": 227,
+    "best_bbox": "598 450 653 477",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2507124,
+     13.0511224
+    ]
+   },
+   "properties": {
+    "object_id": 9,
+    "cls": "vehicle",
+    "uncertainty_m": 3.4,
+    "n_obs": 23,
+    "conf": 0.868,
+    "first_seen": "2026-12-01T06:30:14.000Z",
+    "best_frame": 109,
+    "best_bbox": "714 482 767 507",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2501581,
+     13.0520279
+    ]
+   },
+   "properties": {
+    "object_id": 14,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 12,
+    "conf": 0.893,
+    "first_seen": "2026-12-01T06:30:27.000Z",
+    "best_frame": 62,
+    "best_bbox": "155 342 274 441",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2508525,
+     13.051134
+    ]
+   },
+   "properties": {
+    "object_id": 21,
+    "cls": "vehicle",
+    "uncertainty_m": 3.0,
+    "n_obs": 12,
+    "conf": 0.856,
+    "first_seen": "2026-12-01T06:30:56.200Z",
+    "best_frame": 102,
+    "best_bbox": "536 233 591 259",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.251092,
+     13.0510034
+    ]
+   },
+   "properties": {
+    "object_id": 23,
+    "cls": "person",
+    "uncertainty_m": 3.2,
+    "n_obs": 18,
+    "conf": 0.772,
+    "first_seen": "2026-12-01T06:30:57.700Z",
+    "best_frame": 102,
+    "best_bbox": "268 88 276 96",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2509314,
+     13.0508729
+    ]
+   },
+   "properties": {
+    "object_id": 25,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 12,
+    "conf": 0.776,
+    "first_seen": "2026-12-01T06:30:59.700Z",
+    "best_frame": 109,
+    "best_bbox": "459 173 467 181",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2514832,
+     13.0507836
+    ]
+   },
+   "properties": {
+    "object_id": 46,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 12,
+    "conf": 0.766,
+    "first_seen": "2026-12-01T06:31:32.900Z",
+    "best_frame": 166,
+    "best_bbox": "491 419 499 427",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2517951,
+     13.0511772
+    ]
+   },
+   "properties": {
+    "object_id": 53,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 12,
+    "conf": 0.768,
+    "first_seen": "2026-12-01T06:31:38.400Z",
+    "best_frame": 172,
+    "best_bbox": "874 179 883 188",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2518221,
+     13.0517597
+    ]
+   },
+   "properties": {
+    "object_id": 69,
+    "cls": "person",
+    "uncertainty_m": 3.1,
+    "n_obs": 12,
+    "conf": 0.759,
+    "first_seen": "2026-12-01T06:32:10.600Z",
+    "best_frame": 229,
+    "best_bbox": "736 480 746 489",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2518038,
+     13.0517757
+    ]
+   },
+   "properties": {
+    "object_id": 62,
+    "cls": "vehicle",
+    "uncertainty_m": 3.3,
+    "n_obs": 22,
+    "conf": 0.891,
+    "first_seen": "2026-12-01T06:31:46.900Z",
+    "best_frame": 222,
+    "best_bbox": "740 197 793 221",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2518082,
+     13.0512188
+    ]
+   },
+   "properties": {
+    "object_id": 78,
+    "cls": "person",
+    "uncertainty_m": 3.2,
+    "n_obs": 12,
+    "conf": 0.764,
+    "first_seen": "2026-12-01T06:32:18.600Z",
+    "best_frame": 242,
+    "best_bbox": "769 426 778 435",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2523577,
+     13.0511182
+    ]
+   },
+   "properties": {
+    "object_id": 80,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 24,
+    "conf": 0.762,
+    "first_seen": "2026-12-01T06:32:19.600Z",
+    "best_frame": 313,
+    "best_bbox": "183 413 193 422",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2521386,
+     13.0511208
+    ]
+   },
+   "properties": {
+    "object_id": 81,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 12,
+    "conf": 0.766,
+    "first_seen": "2026-12-01T06:32:19.600Z",
+    "best_frame": 242,
+    "best_bbox": "345 304 355 313",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2523033,
+     13.0510577
+    ]
+   },
+   "properties": {
+    "object_id": 84,
+    "cls": "person",
+    "uncertainty_m": 3.2,
+    "n_obs": 23,
+    "conf": 0.769,
+    "first_seen": "2026-12-01T06:32:20.600Z",
+    "best_frame": 304,
+    "best_bbox": "121 84 130 93",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2517833,
+     13.0509826
+    ]
+   },
+   "properties": {
+    "object_id": 49,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 23,
+    "conf": 0.772,
+    "first_seen": "2026-12-01T06:31:35.900Z",
+    "best_frame": 247,
+    "best_bbox": "791 322 800 331",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2524555,
+     13.0520753
+    ]
+   },
+   "properties": {
+    "object_id": 116,
+    "cls": "person",
+    "uncertainty_m": 3.1,
+    "n_obs": 12,
+    "conf": 0.782,
+    "first_seen": "2026-12-01T06:33:14.300Z",
+    "best_frame": 339,
+    "best_bbox": "326 397 334 406",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2500934,
+     13.0505571
+    ]
+   },
+   "properties": {
+    "object_id": 2,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 11,
+    "conf": 0.777,
+    "first_seen": "2026-12-01T06:30:06.500Z",
+    "best_frame": 21,
+    "best_bbox": "123 367 131 376",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2505463,
+     13.0509597
+    ]
+   },
+   "properties": {
+    "object_id": 6,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 22,
+    "conf": 0.765,
+    "first_seen": "2026-12-01T06:30:12.000Z",
+    "best_frame": 110,
+    "best_bbox": "942 334 951 343",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2503343,
+     13.051129
+    ]
+   },
+   "properties": {
+    "object_id": 10,
+    "cls": "vehicle",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.865,
+    "first_seen": "2026-12-01T06:30:14.500Z",
+    "best_frame": 30,
+    "best_bbox": "398 85 452 113",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2510826,
+     13.052124
+    ]
+   },
+   "properties": {
+    "object_id": 15,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 11,
+    "conf": 0.886,
+    "first_seen": "2026-12-01T06:30:42.700Z",
+    "best_frame": 74,
+    "best_bbox": "220 119 333 215",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2508286,
+     13.0512276
+    ]
+   },
+   "properties": {
+    "object_id": 20,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.767,
+    "first_seen": "2026-12-01T06:30:55.200Z",
+    "best_frame": 102,
+    "best_bbox": "588 353 597 362",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2507584,
+     13.0506891
+    ]
+   },
+   "properties": {
+    "object_id": 28,
+    "cls": "person",
+    "uncertainty_m": 3.1,
+    "n_obs": 11,
+    "conf": 0.78,
+    "first_seen": "2026-12-01T06:31:02.700Z",
+    "best_frame": 120,
+    "best_bbox": "670 466 679 475",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2510359,
+     13.0504247
+    ]
+   },
+   "properties": {
+    "object_id": 32,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.779,
+    "first_seen": "2026-12-01T06:31:06.200Z",
+    "best_frame": 126,
+    "best_bbox": "338 407 346 415",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2509998,
+     13.0501769
+    ]
+   },
+   "properties": {
+    "object_id": 37,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.774,
+    "first_seen": "2026-12-01T06:31:09.700Z",
+    "best_frame": 126,
+    "best_bbox": "359 92 367 100",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2513808,
+     13.05056
+    ]
+   },
+   "properties": {
+    "object_id": 42,
+    "cls": "vehicle",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.865,
+    "first_seen": "2026-12-01T06:31:30.400Z",
+    "best_frame": 160,
+    "best_bbox": "357 401 383 455",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2515837,
+     13.0506027
+    ]
+   },
+   "properties": {
+    "object_id": 43,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.901,
+    "first_seen": "2026-12-01T06:31:30.900Z",
+    "best_frame": 162,
+    "best_bbox": "575 371 674 494",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2514765,
+     13.0510288
+    ]
+   },
+   "properties": {
+    "object_id": 51,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.778,
+    "first_seen": "2026-12-01T06:31:36.900Z",
+    "best_frame": 173,
+    "best_bbox": "477 438 486 447",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2514314,
+     13.0511578
+    ]
+   },
+   "properties": {
+    "object_id": 54,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.769,
+    "first_seen": "2026-12-01T06:31:38.400Z",
+    "best_frame": 172,
+    "best_bbox": "418 221 427 230",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2514285,
+     13.0515565
+    ]
+   },
+   "properties": {
+    "object_id": 59,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.781,
+    "first_seen": "2026-12-01T06:31:43.900Z",
+    "best_frame": 182,
+    "best_bbox": "411 149 419 157",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2520813,
+     13.0515247
+    ]
+   },
+   "properties": {
+    "object_id": 73,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.777,
+    "first_seen": "2026-12-01T06:32:14.100Z",
+    "best_frame": 230,
+    "best_bbox": "417 219 425 227",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2518595,
+     13.0514652
+    ]
+   },
+   "properties": {
+    "object_id": 74,
+    "cls": "person",
+    "uncertainty_m": 3.1,
+    "n_obs": 11,
+    "conf": 0.76,
+    "first_seen": "2026-12-01T06:32:15.100Z",
+    "best_frame": 237,
+    "best_bbox": "693 504 702 513",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2519721,
+     13.051227
+    ]
+   },
+   "properties": {
+    "object_id": 77,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.768,
+    "first_seen": "2026-12-01T06:32:18.600Z",
+    "best_frame": 242,
+    "best_bbox": "558 434 567 443",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2521156,
+     13.0511488
+    ]
+   },
+   "properties": {
+    "object_id": 83,
+    "cls": "vehicle",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.891,
+    "first_seen": "2026-12-01T06:32:19.600Z",
+    "best_frame": 240,
+    "best_bbox": "353 252 406 276",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2522144,
+     13.0509969
+    ]
+   },
+   "properties": {
+    "object_id": 86,
+    "cls": "vehicle",
+    "uncertainty_m": 3.1,
+    "n_obs": 11,
+    "conf": 0.888,
+    "first_seen": "2026-12-01T06:32:21.600Z",
+    "best_frame": 246,
+    "best_bbox": "242 291 267 344",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.252252,
+     13.0507546
+    ]
+   },
+   "properties": {
+    "object_id": 90,
+    "cls": "person",
+    "uncertainty_m": 3.3,
+    "n_obs": 22,
+    "conf": 0.766,
+    "first_seen": "2026-12-01T06:32:24.600Z",
+    "best_frame": 249,
+    "best_bbox": "203 137 212 146",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2519841,
+     13.050525
+    ]
+   },
+   "properties": {
+    "object_id": 94,
+    "cls": "vehicle",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.89,
+    "first_seen": "2026-12-01T06:32:28.100Z",
+    "best_frame": 253,
+    "best_bbox": "518 9 570 33",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2521153,
+     13.0505033
+    ]
+   },
+   "properties": {
+    "object_id": 95,
+    "cls": "vehicle",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.89,
+    "first_seen": "2026-12-01T06:32:28.600Z",
+    "best_frame": 261,
+    "best_bbox": "349 387 401 411",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2523971,
+     13.0511308
+    ]
+   },
+   "properties": {
+    "object_id": 82,
+    "cls": "vehicle",
+    "uncertainty_m": 3.1,
+    "n_obs": 14,
+    "conf": 0.892,
+    "first_seen": "2026-12-01T06:32:19.600Z",
+    "best_frame": 308,
+    "best_bbox": "216 147 269 172",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2525152,
+     13.0517672
+    ]
+   },
+   "properties": {
+    "object_id": 114,
+    "cls": "vehicle",
+    "uncertainty_m": 3.0,
+    "n_obs": 11,
+    "conf": 0.865,
+    "first_seen": "2026-12-01T06:33:10.300Z",
+    "best_frame": 330,
+    "best_bbox": "368 338 422 364",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2505586,
+     13.050429
+    ]
+   },
+   "properties": {
+    "object_id": 1,
+    "cls": "vehicle",
+    "uncertainty_m": 3.3,
+    "n_obs": 20,
+    "conf": 0.891,
+    "first_seen": "2026-12-01T06:30:05.000Z",
+    "best_frame": 10,
+    "best_bbox": "713 15 738 70",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2505464,
+     13.0507517
+    ]
+   },
+   "properties": {
+    "object_id": 4,
+    "cls": "vehicle",
+    "uncertainty_m": 3.2,
+    "n_obs": 17,
+    "conf": 0.868,
+    "first_seen": "2026-12-01T06:30:09.500Z",
+    "best_frame": 26,
+    "best_bbox": "690 363 715 417",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2504197,
+     13.0519801
+    ]
+   },
+   "properties": {
+    "object_id": 13,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 10,
+    "conf": 0.901,
+    "first_seen": "2026-12-01T06:30:26.500Z",
+    "best_frame": 56,
+    "best_bbox": "452 138 613 281",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2507312,
+     13.0501313
+    ]
+   },
+   "properties": {
+    "object_id": 38,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 10,
+    "conf": 0.894,
+    "first_seen": "2026-12-01T06:31:10.700Z",
+    "best_frame": 131,
+    "best_bbox": "638 208 779 311",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2512042,
+     13.0506844
+    ]
+   },
+   "properties": {
+    "object_id": 30,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 18,
+    "conf": 0.899,
+    "first_seen": "2026-12-01T06:31:03.200Z",
+    "best_frame": 163,
+    "best_bbox": "103 301 204 433",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2512224,
+     13.0513436
+    ]
+   },
+   "properties": {
+    "object_id": 19,
+    "cls": "building",
+    "uncertainty_m": 3.3,
+    "n_obs": 18,
+    "conf": 0.9,
+    "first_seen": "2026-12-01T06:30:53.700Z",
+    "best_frame": 181,
+    "best_bbox": "106 328 217 435",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2518149,
+     13.0517163
+    ]
+   },
+   "properties": {
+    "object_id": 61,
+    "cls": "person",
+    "uncertainty_m": 3.4,
+    "n_obs": 10,
+    "conf": 0.763,
+    "first_seen": "2026-12-01T06:31:46.400Z",
+    "best_frame": 193,
+    "best_bbox": "889 482 898 491",
+    "in_floodwater": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2517198,
+     13.052047
+    ]
+   },
+   "properties": {
+    "object_id": 63,
+    "cls": "building",
+    "uncertainty_m": 3.3,
+    "n_obs": 18,
+    "conf": 0.896,
+    "first_seen": "2026-12-01T06:31:50.900Z",
+    "best_frame": 216,
+    "best_bbox": "808 258 931 395",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2519023,
+     13.0509513
+    ]
+   },
+   "properties": {
+    "object_id": 87,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 10,
+    "conf": 0.904,
+    "first_seen": "2026-12-01T06:32:22.100Z",
+    "best_frame": 241,
+    "best_bbox": "570 14 728 130",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2523388,
+     13.0509092
+    ]
+   },
+   "properties": {
+    "object_id": 88,
+    "cls": "building",
+    "uncertainty_m": 3.3,
+    "n_obs": 19,
+    "conf": 0.899,
+    "first_seen": "2026-12-01T06:32:23.100Z",
+    "best_frame": 303,
+    "best_bbox": "101 158 242 285",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.251919,
+     13.0507481
+    ]
+   },
+   "properties": {
+    "object_id": 91,
+    "cls": "person",
+    "uncertainty_m": 3.0,
+    "n_obs": 10,
+    "conf": 0.777,
+    "first_seen": "2026-12-01T06:32:25.100Z",
+    "best_frame": 249,
+    "best_bbox": "617 123 626 132",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2525639,
+     13.0520796
+    ]
+   },
+   "properties": {
+    "object_id": 117,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 10,
+    "conf": 0.893,
+    "first_seen": "2026-12-01T06:33:14.800Z",
+    "best_frame": 333,
+    "best_bbox": "396 48 526 171",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2502312,
+     13.0513221
+    ]
+   },
+   "properties": {
+    "object_id": 11,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 9,
+    "conf": 0.898,
+    "first_seen": "2026-12-01T06:30:17.500Z",
+    "best_frame": 42,
+    "best_bbox": "232 294 379 450",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2508769,
+     13.0519833
+    ]
+   },
+   "properties": {
+    "object_id": 16,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.893,
+    "first_seen": "2026-12-01T06:30:45.200Z",
+    "best_frame": 83,
+    "best_bbox": "473 343 585 487",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2509134,
+     13.0514313
+    ]
+   },
+   "properties": {
+    "object_id": 18,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.897,
+    "first_seen": "2026-12-01T06:30:52.700Z",
+    "best_frame": 91,
+    "best_bbox": "410 20 556 140",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2507012,
+     13.0504107
+    ]
+   },
+   "properties": {
+    "object_id": 34,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 9,
+    "conf": 0.893,
+    "first_seen": "2026-12-01T06:31:06.700Z",
+    "best_frame": 121,
+    "best_bbox": "680 87 812 202",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2508299,
+     13.0503598
+    ]
+   },
+   "properties": {
+    "object_id": 35,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.891,
+    "first_seen": "2026-12-01T06:31:07.700Z",
+    "best_frame": 124,
+    "best_bbox": "527 147 643 282",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2510785,
+     13.0502432
+    ]
+   },
+   "properties": {
+    "object_id": 36,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 9,
+    "conf": 0.896,
+    "first_seen": "2026-12-01T06:31:09.200Z",
+    "best_frame": 128,
+    "best_bbox": "214 244 347 362",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2515491,
+     13.0503515
+    ]
+   },
+   "properties": {
+    "object_id": 41,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.897,
+    "first_seen": "2026-12-01T06:31:27.900Z",
+    "best_frame": 147,
+    "best_bbox": "494 9 645 162",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2517886,
+     13.0506807
+    ]
+   },
+   "properties": {
+    "object_id": 45,
+    "cls": "building",
+    "uncertainty_m": 3.3,
+    "n_obs": 16,
+    "conf": 0.904,
+    "first_seen": "2026-12-01T06:31:32.400Z",
+    "best_frame": 254,
+    "best_bbox": "710 228 840 374",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2516191,
+     13.0507338
+    ]
+   },
+   "properties": {
+    "object_id": 47,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 9,
+    "conf": 0.902,
+    "first_seen": "2026-12-01T06:31:32.900Z",
+    "best_frame": 165,
+    "best_bbox": "613 346 712 473",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2515996,
+     13.0512992
+    ]
+   },
+   "properties": {
+    "object_id": 55,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.899,
+    "first_seen": "2026-12-01T06:31:40.900Z",
+    "best_frame": 178,
+    "best_bbox": "570 229 696 350",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2518503,
+     13.0514211
+    ]
+   },
+   "properties": {
+    "object_id": 58,
+    "cls": "person",
+    "uncertainty_m": 3.5,
+    "n_obs": 9,
+    "conf": 0.758,
+    "first_seen": "2026-12-01T06:31:43.400Z",
+    "best_frame": 184,
+    "best_bbox": "944 417 952 425",
+    "in_floodwater": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2517523,
+     13.0515894
+    ]
+   },
+   "properties": {
+    "object_id": 60,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 18,
+    "conf": 0.896,
+    "first_seen": "2026-12-01T06:31:44.900Z",
+    "best_frame": 226,
+    "best_bbox": "757 117 910 226",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2518531,
+     13.0521931
+    ]
+   },
+   "properties": {
+    "object_id": 65,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 9,
+    "conf": 0.896,
+    "first_seen": "2026-12-01T06:32:05.100Z",
+    "best_frame": 214,
+    "best_bbox": "634 321 774 468",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.252083,
+     13.0516313
+    ]
+   },
+   "properties": {
+    "object_id": 71,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.895,
+    "first_seen": "2026-12-01T06:32:13.100Z",
+    "best_frame": 225,
+    "best_bbox": "362 86 468 220",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2517436,
+     13.050285
+    ]
+   },
+   "properties": {
+    "object_id": 40,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 17,
+    "conf": 0.901,
+    "first_seen": "2026-12-01T06:31:26.900Z",
+    "best_frame": 145,
+    "best_bbox": "725 15 886 175",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2525857,
+     13.050367
+    ]
+   },
+   "properties": {
+    "object_id": 101,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.895,
+    "first_seen": "2026-12-01T06:32:51.300Z",
+    "best_frame": 291,
+    "best_bbox": "423 293 552 435",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2526605,
+     13.0507858
+    ]
+   },
+   "properties": {
+    "object_id": 104,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.891,
+    "first_seen": "2026-12-01T06:32:57.300Z",
+    "best_frame": 298,
+    "best_bbox": "522 68 644 186",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2525373,
+     13.0509414
+    ]
+   },
+   "properties": {
+    "object_id": 106,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.898,
+    "first_seen": "2026-12-01T06:32:59.300Z",
+    "best_frame": 307,
+    "best_bbox": "339 302 502 427",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2526767,
+     13.0513544
+    ]
+   },
+   "properties": {
+    "object_id": 111,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.894,
+    "first_seen": "2026-12-01T06:33:05.300Z",
+    "best_frame": 318,
+    "best_bbox": "519 305 682 405",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2525322,
+     13.051631
+    ]
+   },
+   "properties": {
+    "object_id": 113,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 9,
+    "conf": 0.898,
+    "first_seen": "2026-12-01T06:33:08.800Z",
+    "best_frame": 321,
+    "best_bbox": "336 62 478 213",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2502575,
+     13.0506303
+    ]
+   },
+   "properties": {
+    "object_id": 3,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.892,
+    "first_seen": "2026-12-01T06:30:08.500Z",
+    "best_frame": 17,
+    "best_bbox": "280 40 408 166",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2504386,
+     13.0508908
+    ]
+   },
+   "properties": {
+    "object_id": 7,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.894,
+    "first_seen": "2026-12-01T06:30:12.000Z",
+    "best_frame": 29,
+    "best_bbox": "508 280 616 427",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2503969,
+     13.0516522
+    ]
+   },
+   "properties": {
+    "object_id": 12,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.892,
+    "first_seen": "2026-12-01T06:30:22.500Z",
+    "best_frame": 48,
+    "best_bbox": "421 175 580 278",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2507057,
+     13.0519188
+    ]
+   },
+   "properties": {
+    "object_id": 17,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 8,
+    "conf": 0.901,
+    "first_seen": "2026-12-01T06:30:46.700Z",
+    "best_frame": 84,
+    "best_bbox": "661 291 817 453",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2509454,
+     13.0507753
+    ]
+   },
+   "properties": {
+    "object_id": 27,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.901,
+    "first_seen": "2026-12-01T06:31:02.200Z",
+    "best_frame": 117,
+    "best_bbox": "366 376 507 524",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2506818,
+     13.0506748
+    ]
+   },
+   "properties": {
+    "object_id": 5,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 12,
+    "conf": 0.894,
+    "first_seen": "2026-12-01T06:30:11.000Z",
+    "best_frame": 23,
+    "best_bbox": "800 280 952 394",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2515884,
+     13.0501745
+    ]
+   },
+   "properties": {
+    "object_id": 39,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.893,
+    "first_seen": "2026-12-01T06:31:25.900Z",
+    "best_frame": 144,
+    "best_bbox": "572 87 670 250",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2512441,
+     13.0508906
+    ]
+   },
+   "properties": {
+    "object_id": 26,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 15,
+    "conf": 0.901,
+    "first_seen": "2026-12-01T06:31:01.200Z",
+    "best_frame": 108,
+    "best_bbox": "7 122 152 247",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2520537,
+     13.0512907
+    ]
+   },
+   "properties": {
+    "object_id": 76,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.899,
+    "first_seen": "2026-12-01T06:32:18.100Z",
+    "best_frame": 234,
+    "best_bbox": "409 83 517 185",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2520574,
+     13.0507154
+    ]
+   },
+   "properties": {
+    "object_id": 92,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.902,
+    "first_seen": "2026-12-01T06:32:26.100Z",
+    "best_frame": 253,
+    "best_bbox": "396 192 500 335",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.252533,
+     13.0501404
+    ]
+   },
+   "properties": {
+    "object_id": 99,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.89,
+    "first_seen": "2026-12-01T06:32:48.300Z",
+    "best_frame": 285,
+    "best_bbox": "361 332 467 452",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2524814,
+     13.0507367
+    ]
+   },
+   "properties": {
+    "object_id": 103,
+    "cls": "building",
+    "uncertainty_m": 3.0,
+    "n_obs": 8,
+    "conf": 0.896,
+    "first_seen": "2026-12-01T06:32:56.800Z",
+    "best_frame": 303,
+    "best_bbox": "288 359 414 515",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2523778,
+     13.0513923
+    ]
+   },
+   "properties": {
+    "object_id": 112,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 8,
+    "conf": 0.893,
+    "first_seen": "2026-12-01T06:33:05.800Z",
+    "best_frame": 319,
+    "best_bbox": "163 260 275 417",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2523502,
+     13.0519738
+    ]
+   },
+   "properties": {
+    "object_id": 67,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 14,
+    "conf": 0.897,
+    "first_seen": "2026-12-01T06:32:08.600Z",
+    "best_frame": 217,
+    "best_bbox": "4 197 155 327",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2523549,
+     13.052155
+    ]
+   },
+   "properties": {
+    "object_id": 118,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 8,
+    "conf": 0.9,
+    "first_seen": "2026-12-01T06:33:16.300Z",
+    "best_frame": 336,
+    "best_bbox": "125 77 287 214",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2501,
+     13.0510086
+    ]
+   },
+   "properties": {
+    "object_id": 8,
+    "cls": "building",
+    "uncertainty_m": 3.2,
+    "n_obs": 7,
+    "conf": 0.896,
+    "first_seen": "2026-12-01T06:30:13.500Z",
+    "best_frame": 28,
+    "best_bbox": "83 102 199 232",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.251799,
+     13.0513732
+    ]
+   },
+   "properties": {
+    "object_id": 57,
+    "cls": "building",
+    "uncertainty_m": 3.3,
+    "n_obs": 14,
+    "conf": 0.904,
+    "first_seen": "2026-12-01T06:31:42.400Z",
+    "best_frame": 176,
+    "best_bbox": "817 63 948 211",
+    "in_floodwater": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2524031,
+     13.0501894
+    ]
+   },
+   "properties": {
+    "object_id": 100,
+    "cls": "building",
+    "uncertainty_m": 3.1,
+    "n_obs": 6,
+    "conf": 0.897,
+    "first_seen": "2026-12-01T06:32:49.800Z",
+    "best_frame": 285,
+    "best_bbox": "180 244 322 407",
+    "in_floodwater": null
+   }
+  }
+ ]
+}

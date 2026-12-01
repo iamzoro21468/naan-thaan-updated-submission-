@@ -1,0 +1,101 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2505532,
+     13.0517626
+    ]
+   },
+   "properties": {
+    "name": "Hospital A",
+    "kind": "hospital",
+    "flood_frac": 0.0,
+    "status": "operational"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2522127,
+     13.0504971
+    ]
+   },
+   "properties": {
+    "name": "Hospital B",
+    "kind": "hospital",
+    "flood_frac": 0.0,
+    "status": "operational"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2505532,
+     13.0511299
+    ]
+   },
+   "properties": {
+    "name": "Shelter 1",
+    "kind": "shelter",
+    "flood_frac": 0.0,
+    "status": "operational"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.251383,
+     13.0517626
+    ]
+   },
+   "properties": {
+    "name": "Shelter 2",
+    "kind": "shelter",
+    "flood_frac": 0.0,
+    "status": "operational"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2522127,
+     13.0517626
+    ]
+   },
+   "properties": {
+    "name": "Shelter 3",
+    "kind": "shelter",
+    "flood_frac": 0.0,
+    "status": "operational"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2505532,
+     13.0504971
+    ]
+   },
+   "properties": {
+    "name": "Response Base",
+    "kind": "base",
+    "flood_frac": 0.0,
+    "status": "operational"
+   }
+  }
+ ]
+}
